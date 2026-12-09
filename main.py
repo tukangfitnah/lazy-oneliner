@@ -21,6 +21,7 @@ Why this line fits the brief:
 
 import os
 
+# Output contract: exactly one line, at most 200 chars, one trailing newline.
 ENTRY = (
     "I set alarms for 6, 6:05, 6:10 and 6:15 \u2014 not to wake up, "
     "but so my phone feels productive while I sleep."
